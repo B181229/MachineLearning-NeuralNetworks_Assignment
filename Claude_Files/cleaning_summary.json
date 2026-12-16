@@ -1,0 +1,24 @@
+{
+  "raw_rows": 776,
+  "recovered_cells_wrong_format": 396,
+  "rows_with_unreadable_label": 0,
+  "zeros_set_to_nan": {
+    "Glucose": 5,
+    "BloodPressure": 33,
+    "SkinThickness": 230,
+    "Insulin": 369,
+    "BMI": 10
+  },
+  "duplicates_removed": 8,
+  "clean_rows": 768,
+  "missing_after_cleaning": {
+    "Pregnancies": 25,
+    "Glucose": 39,
+    "BloodPressure": 54,
+    "SkinThickness": 227,
+    "Insulin": 410,
+    "BMI": 30,
+    "DiabetesPedigree": 0,
+    "Age": 0
+  }
+}
