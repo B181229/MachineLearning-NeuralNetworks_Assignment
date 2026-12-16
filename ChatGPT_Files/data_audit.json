@@ -1,0 +1,49 @@
+{
+  "source_rows_after_header": 776,
+  "rows_retained_with_valid_target": 776,
+  "rows_excluded_for_unrecognized_or_missing_target": 0,
+  "target_labels_original": {
+    "0": 361,
+    "1": 195,
+    "false": 43,
+    "Negative": 37,
+    "Neg": 34,
+    "No": 30,
+    "Yes": 25,
+    "true": 18,
+    "Pos": 17,
+    "Positive": 16
+  },
+  "class_counts": {
+    "0": 505,
+    "1": 271
+  },
+  "missing_feature_cells_after_cleaning": {
+    "Pregnancies": 25,
+    "glucose_level (mg/dL)": 39,
+    "Blood Pressure": 128,
+    "SKIN_THICKNESS": 230,
+    "Insulin (mu U/ml)": 416,
+    "BMI": 89,
+    "Diabetes_Pedigree_Func": 0,
+    "Age": 1
+  },
+  "zero_values_reclassified_as_missing": [
+    "glucose_level (mg/dL)",
+    "Blood Pressure",
+    "SKIN_THICKNESS",
+    "Insulin (mu U/ml)",
+    "BMI"
+  ],
+  "features": [
+    "Pregnancies",
+    "glucose_level (mg/dL)",
+    "Blood Pressure",
+    "SKIN_THICKNESS",
+    "Insulin (mu U/ml)",
+    "BMI",
+    "Diabetes_Pedigree_Func",
+    "Age"
+  ],
+  "target": "Outcome (0=negative, 1=positive)"
+}
