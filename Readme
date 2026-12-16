@@ -1,1 +1,14 @@
 
+Diabetes Prediction: Machine Learning Model Comparison
+
+Project Overview
+
+This project investigates diabetes prediction using machine learning classification techniques.
+
+The assignment compares two generative AI tools, ChatGPT and Claude, in their approaches to dataset preprocessing, exploratory data analysis, model implementation and performance evaluation.
+
+Machine Learning Models
+
+Random Forest
+
+XGBoost
